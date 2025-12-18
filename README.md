@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Nicolas 👋
 
-<!--
-**Nictheprogrammer/Nictheprogrammer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a teen who loves programming and learning how things work.
 
-Here are some ideas to get you started:
+### 💻 What I'm into
+- Learning **Python** and **JavaScript**
+- Building small projects and experimenting
+- Interested in **ai engineering** and **web development**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Current goals
+- Get better at problem-solving
+- Build more real-world projects
+- Learn Git and open source basics
+
+### 🎮 Fun stuff
+- I like games, music, and late-night coding
+
+> Still learning, still improving 🙂
